@@ -9,6 +9,16 @@ import {
 
 const projects = [
   {
+    title: "YouTube Clone ",
+    category: "Project",
+    image:
+      "https://images.unsplash.com/photo-1521302200778-33500795e128?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    description:
+      "Youtube Clone with exact UI and functioning.",
+    liveDemo: "https://yt-c-lone-v1.vercel.app/",
+    github: "https://github.com/rutvi09/yt_CLone_v1",
+  },
+  {
     title: "Beauty Website",
     category: "Frontend",
     image:
